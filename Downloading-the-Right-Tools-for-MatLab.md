@@ -22,9 +22,16 @@ After downloading the symbolic math toolbox you should be able to use the functi
 Example: 
 
          MinMax(x^2 + y^2) ↵ % Will give you an error
-         
+
+
+***
+
+
          syms x y;
 
-         MinMax(x^2 + y^2) ↵ % Will work a charm (Will also work as long as you have "x = 1x1 sym & y = 1x1 sym" in the Workspace)
+         MinMax(x^2 + y^2) ↵ % Will work a charm
+
+
+This is what it should look like in your workspace before you use the functions (some functions will also require z):
 
 ![image](https://user-images.githubusercontent.com/115742072/196849567-94123bda-320c-4edf-b0cf-ff9b18acbec0.png)
